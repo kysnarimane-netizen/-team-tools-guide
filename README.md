@@ -1,3 +1,15 @@
-# -team-tools-guide
-A collaborative guide to software development tools.
+# Team Tools Guide
 
+A collaborative guide to essential software development and teamwork tools.
+
+## Overview
+This repository provides an introduction to version control and collaborative workflows using Git and GitHub.
+
+## Tools Covered
+- **Git:** Distributed version control system for tracking changes in source code.
+- **GitHub:** Cloud hosting platform for Git repositories, issue tracking, and Pull Requests.
+- **Command Prompt / Terminal:** Command-line interface used to execute Git commands locally.
+
+## Team Members
+- **Student A:** Bensidaoui Narimane (Documentation & README)
+- **Student B:** Collaborator (Contributing Guidelines)
