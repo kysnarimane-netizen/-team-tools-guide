@@ -13,3 +13,8 @@ This repository provides an introduction to version control and collaborative wo
 ## Team Members
 - **Student A:** Bensidaoui Narimane (Documentation & README)
 - **Student B:** Collaborator (Contributing Guidelines)
+## Getting Started
+To clone this repository locally, run:
+```bash
+git clone [https://github.com/kysnarimane-netizen/team-tools-guide.git](https://github.com/kysnarimane-netizen/team-tools-guide.git)
+cd team-tools-guide
