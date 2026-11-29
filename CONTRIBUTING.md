@@ -23,3 +23,13 @@ Thank you for your interest in contributing to Team Tools Guide!
 ## Code Review
 
 Every contribution should be reviewed by another team member before being merged into the main branch.
+## Branch Naming Convention
+
+Use descriptive branch names following this format:
+
+- `docs/feature-name` for documentation changes.
+- `feature/feature-name` for new features.
+- `fix/issue-name` for bug fixes.
+
+Example: `docs/contributing`.
+
